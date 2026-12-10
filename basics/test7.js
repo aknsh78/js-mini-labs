@@ -25,11 +25,12 @@ console.log(Math.floor(5.23));
 console.log(Math.min(2,4,62,1));
 console.log(Math.max(2,4,62,1));
 console.log(Math.random());//between 0 and 1
-console.log((Math.random()*10)+1);
-console.log((Math.floor(Math.random()*10)+1));
+console.log((Math.random()*10)+1);//1 digit shift to avoid 0.01 type cases min value 1 
+console.log(Math.floor(Math.random()*10)+1);
 
-const min=23
-const max=57
+const min=10
+const max=20
+
 console.log(Math.floor(Math.random()*(max-min+1))+min)
 
 

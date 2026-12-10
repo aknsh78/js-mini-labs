@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="text" id="t1" onkeyup="m3()">
+
+    <div id="d"></div>
+
+    <button type="button" onclick="buttonClick()" id="b1">
+        Click me
+    </button>
+
+    <br><br>
+
+    <img 
+        src="https://images.pexels.com/photos/10615070/pexels-photo-10615070.jpeg?cs=tinysrgb&dpr=1&w=500"
+        alt=""
+        id="i1"
+        height="100"
+        width="100"
+        onmouseout="m2()"
+        onmouseenter="m1()"
+    >
+
+<script>
+
+let products = [
+    "HP Laptop",
+    "Samsung Galaxy M35",
+    "Apple iPhone 15",
+    "Sony Headphones",
+    "Logitech Mouse",
+    "Dell Monitor",
+    "Apple iPad",
+    "Boat Smartwatch",
+    "JBL Speaker",
+    "Canon Printer",
+    "Men Cotton T-Shirt",
+    "Women Kurti",
+    "Blue Denim Jeans",
+    "Men Formal Shirt",
+    "Women Summer Dress",
+    "Winter Hoodie",
+    "Leather Jacket",
+    "Cotton Saree",
+    "Sports Track Pants",
+    "Women Top",
+    "Nike Running Shoes",
+    "Adidas Sneakers",
+    "Men Formal Shoes",
+    "Women Sandals",
+    "Sports Slippers",
+    "Women Heels",
+    "Men Loafers",
+    "Running Shoes",
+    "Canvas Shoes",
+    "Women Flats",
+    "Wooden Study Table",
+    "Office Chair",
+    "Bookshelf",
+    "Sofa Set",
+    "Bedside Table",
+    "Dining Table",
+    "Plastic Chair",
+    "Wardrobe",
+    "Shoe Rack",
+    "Computer Desk",
+    "Face Wash",
+    "Vitamin C Serum",
+    "Sunscreen SPF 50",
+    "Moisturizer",
+    "Shampoo",
+    "Conditioner",
+    "Lipstick",
+    "Body Lotion",
+    "Perfume",
+    "Compact Powder",
+    "School Backpack",
+    "Laptop Backpack",
+    "Travel Duffel Bag",
+    "Women's Handbag",
+    "Office Messenger Bag",
+    "Travel Trolley Bag",
+    "Sling Bag",
+    "Gym Bag",
+    "Wallet",
+    "Leather Belt",
+    "Wireless Keyboard",
+    "Gaming Mouse",
+    "Mechanical Keyboard",
+    "Power Bank",
+    "Bluetooth Earbuds",
+    "USB-C Cable",
+    "External Hard Drive",
+    "Webcam",
+    "WiFi Router",
+    "Smart LED Bulb",
+    "Non Stick Cookware Set",
+    "Electric Kettle",
+    "Mixer Grinder",
+    "Air Fryer",
+    "Water Bottle",
+    "Lunch Box",
+    "Coffee Maker",
+    "Pressure Cooker",
+    "Dinner Set",
+    "Toaster",
+    "Yoga Mat",
+    "Dumbbells Set",
+    "Cricket Bat",
+    "Football",
+    "Badminton Racket",
+    "Skipping Rope",
+    "Tennis Racket",
+    "Cycling Helmet",
+    "Resistance Bands",
+    "Gym Gloves",
+    "Notebook Set",
+    "Ball Pen Pack",
+    "Scientific Calculator",
+    "Desk Organizer",
+    "Highlighter Set",
+    "Drawing Kit",
+    "Sticky Notes Pack",
+    "Whiteboard",
+    "Table Lamp",
+    "Wall Clock"
+];
+
+function m4() {
+    
+    let data=document.getElementById("t1").value.toLowerCase();
+    let div=document.getElementById("d");
+    if(data="") return "";
+    for(let i=0;i<products.length;i++){
+        if(products[i].toLowerCase().includes(data)){
+            data
+            
+            
+        }
+    }
+}   
+
+
+function buttonClick() {
+    let name = document.getElementById("t1").value;
+    alert(name);
+}
+
+function m1() {
+    document.getElementById("i1").height = 200;
+    document.getElementById("i1").width = 200;
+}
+
+function m2() {
+    document.getElementById("i1").height = 100;
+    document.getElementById("i1").width = 100;
+}
+
+function m3() {
+    let data = document.getElementById("t1").value;
+    document.getElementById("d").innerText = data;
+}
+
+</script>
+
+</body>
+</html>
