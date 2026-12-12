@@ -1,70 +1,55 @@
-//object declared using constructor 
-const tinderUser= new Object()//singleton object
-console.log(tinderUser);//empty object
+//object
 
+//singleton
+// Object.create()// constructor method through
 
-const tinderUser2= {}//non singleton object
-console.log(tinderUser2);//empty object
+//object literals
+// const jsuser={
+//     name:"mansi",
+//     age:"21",
+//     "full name":"mansi kukshal",
+//     location:"ghaziabad",
+//     email:"akansha@gmail.com",
+//     isLoggedIn:false,
+//     lastLoginDays:["Monday","Saturday"]
+// }
+// console.log(jsuser.email)
+// console.log(jsuser["email"])
+// console.log(jsuser["full name"])//by other cannot write gives error
 
-
-tinderUser.id="123abs"
-tinderUser.name="Sammy"
-tinderUser.isloggedin=false
-// console.log(tinderUser)// id: '123abs', name: 'Sammy', isloggedin: false }
-
-const regularUser={
-    email:"akansha@gmail.com",
-    fullname:{
-        userfullname:{
-            firstname:"akansha",
-            lastname:"kukshal"
-        }
-    }
+//object literals
+const sym=Symbol("key1")//symbol define
+const jususer={
+    name:"manvi",
+    "full name":"manvi chahuhan",
+    email:"manvi@gmail.com",
+    [sym]:"mykey1",//act like keys
+    age:18,
+    lastlogin:["mon","tue"]
 }
-console.log(regularUser.fullname);
-console.log(regularUser.fullname.userfullname);
-console.log(regularUser.fullname.userfullname.lastname)
-// console.log(regularUser.fullname?.userfullname.lastname)//? optional chaning : does the protection in the case if full name is does not exist
+console.log(jususer.name)
+console.log(jususer["name"])
+console.log(jususer["full name"])
+// console.log(jususer.sym)// take as string sym: 'mykey1',
+// console.log(typeof jususer.sym)//string
 
-//object combining
-const object1={1:"a",2:"b"}
-const object2={3:"a",4:"b"}
-const object4={5:"a",6:"b"}
-const object5={3:"a",4:"b"}
+console.log(jususer[sym])//printing symbol key [Symbol(key1)]: 'mykey1'
 
-const object3={object1,object2};
-console.log(object3)//{ object1: { '1': 'a', '2': 'b' }, object2: { '3': 'a', '4': 'b' } }
+jususer.email="hitech@gail.com"
+// Object.freeze(jususer)
+jususer.email="nilesh@gail.com"
+console.log(jususer)
 
-const obj3=Object.assign({}/*target*/,object1,object2,object4,object5/*scorces*/)
-//Copy the values of all of the enumerable own properties from one or more source objects to a target object. Returns the target object.
-//otherwise source would be onject1 in this case and the value of object 1 and obj3 would be same as the source are stored in the targeted object 1
-console.log(obj3)//{ '1': 'a', '2': 'b', '3': 'a', '4': 'b' }
+//adding function in object
+jususer.greeting=function()
+{
+    console.log("Hello there")
+}
+console.log(jususer.greeting);//undefined when refer to method . Function (anonymous)] function not executed only function refernce has come
+console.log(jususer.greeting());
 
-const objnew={...object1,...object2}
-console.log(objnew)
-
-/************************************ */
-const users=[
-    {
-        id:1,
-        email:"h@gmail.com"
-    },
-    {
-        id:2,
-        email:"g@gmail.com"
-    },
-    {
-        id:3,
-        email:"i@gmail.com"
-    },
-]
-console.log(users[1].email)
-
-console.log(tinderUser);
-console.log(Object.keys(tinderUser));//datatype:array
-console.log(Object.values(tinderUser));//datatype:array
-console.log(Object.entries(tinderUser));//datatype:array array inside array
-
-console.log(tinderUser.hasOwnProperty('isLoggedIn'));//to check whether a property exists or not
-console.log(tinderUser.hasOwnProperty('name'));//to check whether a property exists or not
-
+jususer.greetingTwo=function()
+{
+    console.log(`Hello there, ${this.name}`);//object properties using this
+}
+console.log(jususer.greetingTwo());
