@@ -11,6 +11,9 @@
     <div class="container">
         <h2>Employee Registration </h2>
         <form onsubmit="addEmployee(event)" id="employeeForm">
+            <label for="empid">Emp ID</label>
+            <input type="text" id="empid">
+            <br> <br>
             <label for="name">Name:</label>
             <input type="text" id="name">
             <br><br>
@@ -19,6 +22,7 @@
             <br> <br>
             <label for="qualification">Qualification:</label>
             <select name="qualification" id="qualification" required>
+                <option value="qualification">qualification</option>
                 <option value="btech">Btech</option>
                 <option value="bca">BCA</option>
                 <option value="mca">MCA</option>
@@ -34,6 +38,7 @@
         <table border="1" cellpadding="10">
             <thead>
                 <tr>
+                    <th>Emp ID</th>
                     <th>Name</th>
                     <th>Email</th>
                     <th>Qualification</th>
