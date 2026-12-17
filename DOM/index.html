@@ -1,16 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <title>DOM learning</title>
+    <title>DOM Learning</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+    </style>
 </head>
-
 <body>
     <div class="bg-black">
-        <h1 class="heading"> DOM learning </h1>
+        <h1 id="title" class="heading">
+            DOM Learning <span style="display:none;">test text</span>
+        </h1>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <h2>Lorem ipsum dolor sit amet.</h2>
         <p>Lorem ipsum dolor sit amet.</p>
+        <input type="password">
+        <ul>
+            <li>one</li>
+            <li>two</li>
+            <li>three</li>
+        </ul>
     </div>
-</body>
 
-</htm l>
+    <script>
+        /*
+        DOM - Selecting and Manipulating Elements
+
+        1. getElementById() - Selects an element by ID.
+        const title = document.getElementById('title')
+
+        2. Accessing ID and Class
+        title.id         // 'title'
+        title.className  // 'heading'
+
+        3. getAttribute() - Reads an attribute.
+        title.getAttribute('id')
+        title.getAttribute('class')
+
+        4. setAttribute() - Adds or overwrites an attribute.
+        title.setAttribute('class', 'test heading')
+
+        5. style - Modifies inline CSS.
+        title.style.backgroundColor = 'green'
+        title.style.padding = '18px'
+        title.style.borderRadius = '18px'
+        title.style.color = 'white'
+
+        Note: CSS properties use camelCase in JavaScript.
+        background-color → backgroundColor
+        font-size        → fontSize
+        border-radius    → borderRadius
+
+        6. Accessing Content
+        title.innerText    // Visible text only
+        title.textContent  // All text, including hidden text
+        title.innerHTML    // Text along with HTML tags
+
+        7. Modifying Content
+        title.innerText = 'Learning JavaScript'
+        title.textContent = 'Learning DOM'
+        title.innerHTML = '<b>Learning DOM</b>'
+
+        8. getElementsByClassName()
+        Returns a live HTMLCollection of matching elements.
+
+        document.getElementsByClassName('heading')
+        document.getElementsByClassName('heading')[0]
+
+        9. querySelector()
+        Returns the first matching element or null.
+
+        document.querySelector('h1')
+        document.querySelector('#title')
+        document.querySelector('.heading')
+        document.querySelector('input[type="password"]')
+        document.querySelector('p:first-child')
+
+        Note:
+        p:first-child selects a paragraph only if it is
+        the first element child of its parent.
+
+        input[type="password"]  → Selects password input
+        input [type="password"] → Searches inside input
+
+        */
+    </script>
+</body>
+</html>
